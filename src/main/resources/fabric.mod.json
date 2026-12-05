@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "more_sneak",
+  "version": "${version}",
+  "name": "More Sneak",
+  "description": "VALORANT-inspired airborne crouch hitbox movement.",
+  "authors": [
+    "AlexanderGG-0520"
+  ],
+  "environment": "*",
+  "mixins": [
+    "more_sneak.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "1.20.1",
+    "java": ">=17"
+  }
+}
